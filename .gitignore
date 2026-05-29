@@ -1,0 +1,13 @@
+.env
+.ghl_token_cache.json
+
+**/__pycache__/
+
+.dlt/
+
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+
+.vscode/
+CLAUDE.md

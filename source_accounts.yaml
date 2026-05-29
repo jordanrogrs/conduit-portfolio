@@ -1,0 +1,116 @@
+# Conduit — source_accounts config (POC)
+# In production this moves to Postgres.
+#
+# location_id: ALWAYS present (every client has at least one location)
+# coverage: single (serves only this location) | shared (serves all client locations)
+# status: active | migrating | inactive
+
+source_accounts:
+
+  # ──────────────────────────────────────────────
+  # CLIENT 100 — Acme Dental Group
+  # Single location: 1001
+  # ──────────────────────────────────────────────
+
+  - id: 1
+    client_id: 100
+    location_id: 1001
+    source: google_ads
+    platform_account_id: "123-456-7890"
+    coverage: single
+    status: inactive
+    effective_from: "2025-01-15"
+    effective_to: null
+    replaced_by_id: null
+    credentials_ref: "secrets/google/gbp_oauth_token"
+    sync_frequency: daily
+    notes: null
+
+  - id: 2
+    client_id: 100
+    location_id: 1001
+    source: google_analytics
+    platform_account_id: 123456789
+    coverage: single
+    status: active
+    effective_from: "2025-01-15"
+    effective_to: null
+    replaced_by_id: null
+    credentials_ref: "secrets/google/gbp_oauth_token"
+    sync_frequency: daily
+    notes: null
+
+  - id: 3
+    client_id: 100
+    location_id: 1001
+    source: search_console
+    platform_account_id: "sc-domain:example-client.com"
+    coverage: single
+    status: active
+    effective_from: "2025-01-15"
+    effective_to: null
+    replaced_by_id: null
+    credentials_ref: "secrets/google/gbp_oauth_token"
+    sync_frequency: daily
+    notes: null
+
+  - id: 4
+    client_id: 100
+    location_id: 1001
+    source: google_business
+    platform_account_id: "accounts/100000000000000000001/locations/200000000000000000001"
+    coverage: single
+    status: active
+    effective_from: "2025-01-15"
+    effective_to: null
+    replaced_by_id: null
+    credentials_ref: "secrets/google/gbp_oauth_token"
+    sync_frequency: daily
+    notes: null
+
+  - id: 5
+    client_id: 100
+    location_id: 1001
+    source: meta_ads
+    platform_account_id: null
+    coverage: single
+    status: inactive
+    effective_from: "2025-01-15"
+    effective_to: null
+    replaced_by_id: null
+    credentials_ref: "secrets/meta/ads_auth"
+    sync_frequency: daily
+    notes: null
+
+  - id: 6
+    client_id: 100
+    location_id: 1001
+    source: go_high_level
+    platform_account_id: "aBcDeFgHiJkLmNoPqRsT"
+    coverage: single
+    status: active
+    effective_from: "2025-01-15"
+    effective_to: null
+    replaced_by_id: null
+    credentials_ref: "secrets/gohighlevel/oauth_token"
+    sync_frequency: daily
+    notes: null
+
+  # ──────────────────────────────────────────────
+  # CLIENT 101 — Riverside Chiropractic
+  # Single location: 1002
+  # ──────────────────────────────────────────────
+
+  - id: 7
+    client_id: 101
+    location_id: 1002
+    source: meta_ads
+    platform_account_id: "act_1234567890123456"
+    coverage: single
+    status: active
+    effective_from: "2023-04-27"
+    effective_to: null
+    replaced_by_id: null
+    credentials_ref: "secrets/meta/ads_auth"
+    sync_frequency: daily
+    notes: null

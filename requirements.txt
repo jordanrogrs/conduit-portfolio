@@ -1,0 +1,7 @@
+dlt[bigquery]==1.27.0
+duckdb==1.5.3
+google-cloud-bigquery==3.41.0
+google-cloud-secret-manager==2.28.0
+PyYAML==6.0.3
+python-dotenv==1.2.2
+requests==2.34.2
